@@ -5,7 +5,7 @@ Make sure you have Ruby 2, Rails 4, node.js (or some JS runtime), and PostgreSQL
 ### Mac OS X
 1. [Follow this, skipping SQLite and stopping once you've installed Rails.](http://www.createdbypete.com/articles/ruby-on-rails-development-setup-for-mac-osx/)
 2. Install [Postgres.app](http://postgresapp.com/).
-3. Install *node.js*: [brew install node]
+3. Install **node.js**: `brew install node`
 
 ### Windows
 
