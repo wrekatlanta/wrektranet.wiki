@@ -1,10 +1,10 @@
 ## System Dependencies
 
-Make sure you have Ruby 2, Rails 4, node.js (or some JS runtime), and PostgreSQL installed. If not, follow one of the below!
+Make sure you have Ruby 2, Rails 4, node.js (or some JS runtime), and MySQL installed. If not, follow one of the below!
 
 ### Mac OS X
 1. [Follow this, skipping SQLite and stopping once you've installed Rails.](http://www.createdbypete.com/articles/ruby-on-rails-development-setup-for-mac-osx/)
-2. Install [Postgres.app](http://postgresapp.com/).
+2. [Install MySQL](http://madebyhoundstooth.com/blog/install-mysql-on-mountain-lion-with-homebrew/).
 3. Install **node.js**: `brew install node`
 
 ### Windows
@@ -20,7 +20,7 @@ You're using Linux, surely you can figure it out!
 What is [Vagrant](http://vagrantup.com)? It's a headless (no UI), virtual development environment. You can run Vagrant in [VirtualBox](http://virtualbox.org) on pretty much any machine, so this is a good option if you want to skip the OS-specific stuff.
 
 1. Install Vagrant and VirtualBox.
-2. `git clone https://github.com/amaia/rails-starter-box`
+2. `git clone https://github.com/amaia/rails-starter-box` - this is a Rails starter box for Vagrant that's configured to install most things you'll need.
 3. `cd rails-starter-box`
 4. `git submodule init`
 5. `git submodule update`
@@ -49,6 +49,8 @@ What is [Vagrant](http://vagrantup.com)? It's a headless (no UI), virtual develo
 
 1. Copy `config/database.yml.example` to `config/database.yml`.
 2. Set a `username` and `password` if necessary.
+
+The Rails Vagrant box might have a username and password. Try looking it up or looking through its source. Someone should udpate this if they figure it out.
 
 Now you can run the commands to set the database up (creating it, loading the database schema, setting up the separate testing database):
 
