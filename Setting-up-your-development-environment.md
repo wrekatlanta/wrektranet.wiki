@@ -50,6 +50,20 @@ What is [Vagrant](http://vagrantup.com)? It's a headless (no UI), virtual develo
 1. Copy `config/database.yml.example` to `config/database.yml`.
 2. Set a `username` and `password` if necessary.
 
+Now you can run the commands to set the database up (creating it, loading the database schema, setting up the separate testing database):
+
+```bash
+bundle exec rake db:create:all
+bundle exec rake db:schema:load
+bundle exec rake db:test:prepare
+```
+
+### Seed
+1. Copy `config/application.yml.example` to `config/application.yml`.
+2. Run `bundle exec rake db:seed`
+
+Start the app with `rails server` or `rails s` and you are good to go, but I recommend running `guard` to watch for updates to tests and changes that require restarting the server.
+
 ## Help, I've run into some issues!
 
-google it first pls
+google it first pls, put FAQs below if you think it's helpful.
