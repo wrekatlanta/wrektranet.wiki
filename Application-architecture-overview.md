@@ -12,6 +12,6 @@ For controllers, you must add the appropriate namespace, e.g. `class Admin::Cont
 
 When you're generating links, you usually need to add the namespace, e.g. `admin_psas_path`, `new_admin_psa_path`, etc. These tend to sound like weird names, but no worries.
 
-When you're making views for a subsection, you'll usually have a file for each main action (`edit`, `index`, `new`, show`), a reusable partial for the form (`_form`), and a partial for any tab-based navigation (`_navigation`).
+When you're making views for a subsection, you'll usually have a file for each main action (`edit`, `index`, `new`, `show`), a reusable partial for the form (`_form`), and a partial for any tab-based navigation (`_navigation`).
 
 The PSA book is the best quick example, and it has on-air and admin sides.
