@@ -64,6 +64,8 @@ bundle exec rake db:test:prepare
 
 Start the app with `rails server` or `rails s` and you are good to go, but I recommend running `guard` to watch for updates to tests and changes that require restarting the server.
 
+Go to `localhost:3000` to see the app. You can login with `gpb@wrek.org` and `password`.
+
 ## Help, I've run into some issues!
 
 google it first pls, put FAQs below if you think it's helpful.
