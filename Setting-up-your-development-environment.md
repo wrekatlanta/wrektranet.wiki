@@ -35,16 +35,6 @@ What is [Vagrant](http://vagrantup.com)? It's a headless (no UI), virtual develo
 
 1. `bundle` to install all the dependencies for this project.
 
-## Database (with Vagrant-specific instructions)
-
-1. Copy `config/database.yml.example` to `config/database.yml`.
-2. `sudo -u postgres psql` (Vagrant)
-3. `\password vagrant` (Vagrant)
-4. Change the password for user *vagrant* in PostgreSQL. (Vagrant)
-5. Add username and password under `development` and `test` in `config/database.yml`.
-6. Add `host: localhost` under `development` and `test`.
-7. Add `template: template0` under `development` and `test`.
-
 ## Database
 
 1. Copy `config/database.yml.example` to `config/database.yml`.
