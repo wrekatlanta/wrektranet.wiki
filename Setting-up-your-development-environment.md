@@ -1,21 +1,21 @@
-## System Dependencies
+### System Dependencies
 
 Make sure you have Ruby 2, Rails 4, node.js (or some JS runtime), and MySQL installed. If not, follow one of the below!
 
-### Mac OS X
+#### Mac OS X
 1. [Follow this, skipping SQLite and stopping once you've installed Rails.](http://www.createdbypete.com/articles/ruby-on-rails-development-setup-for-mac-osx/)
 2. [Install MySQL](http://madebyhoundstooth.com/blog/install-mysql-on-mountain-lion-with-homebrew/).
 3. Install **node.js**: `brew install node`
 
-### Windows
+#### Windows
 
 Can someone help me out here?
 
-### Linux
+#### Linux
 
 You're using Linux, surely you can figure it out!
 
-### Vagrant
+#### Vagrant
 
 What is [Vagrant](http://vagrantup.com)? It's a headless (no UI), virtual development environment. You can run Vagrant in [VirtualBox](http://virtualbox.org) on pretty much any machine, so this is a good option if you want to skip the OS-specific stuff.
 
@@ -31,11 +31,11 @@ What is [Vagrant](http://vagrantup.com)? It's a headless (no UI), virtual develo
 11. Install nodejs as a JavaScript runtime: `sudo apt-get install nodejs`
 13. `cd /vagrant/wrektranet-new` to get to the project directory.
 
-## Dependencies
+### Dependencies
 
 1. `bundle` to install all the dependencies for this project.
 
-## Database
+### Database
 
 1. Copy `config/database.yml.example` to `config/database.yml`.
 2. Set a `username` and `password` if necessary.
@@ -50,7 +50,7 @@ bundle exec rake db:schema:load
 bundle exec rake db:test:prepare
 ```
 
-### Seed
+#### Seed
 1. Copy `config/application.yml.example` to `config/application.yml`.
 2. Run `bundle exec rake db:seed`
 
@@ -58,6 +58,6 @@ Start the app with `rails server` or `rails s` and you are good to go, but I rec
 
 Go to `localhost:3000` to see the app. You can login with `gpb@wrek.org` and `password`.
 
-## Help, I've run into some issues!
+### Help, I've run into some issues!
 
 google it first pls, put FAQs below if you think it's helpful.
