@@ -24,7 +24,7 @@ What is [Vagrant](http://vagrantup.com)? It's a headless (no UI), virtual develo
 3. `cd rails-starter-box`
 4. `git submodule init`
 5. `git submodule update`
-6. `git clone git@github.com:wrekatlanta/wrektranet-new.git`
+6. `git clone git@github.com:wrekatlanta/wrektranet.git`
 7. Run `vagrant up` to set up the virtual machine.
 8. Run `vagrant ssh` to ssh into your virtual machine.
 9. Upgrade to Ruby 2.0 by running: `rvm install 2.0.0 && rvm --default use 2.0.0`
