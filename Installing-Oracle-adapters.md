@@ -1,0 +1,1 @@
+The playlist and other music-related data is stored in an Oracle database at OIT. You'll need the [oracle-enhanced](https://github.com/rsim/oracle-enhanced) adapter to use it in Rails models. [Follow these instructions if you to get it setup.](https://coderwall.com/p/nvva7a)
