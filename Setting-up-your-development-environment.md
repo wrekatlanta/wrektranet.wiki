@@ -33,7 +33,9 @@ What is [Vagrant](http://vagrantup.com)? It's a headless (no UI), virtual develo
 
 ### Dependencies
 
-1. `bundle` to install all the dependencies for this project.
+* `bundle` to install all the dependencies for this project.
+* If you don't plan on using any of the playlist/music data (from the Oracle database) locally, you can run: `bundle install --without=oracle`
+* If you need to install Oracle drivers, [follow this guide](https://github.com/wrekatlanta/wrektranet/wiki/Installing-Oracle-adapters) and run `bundle` normally.
 
 ### Database
 
