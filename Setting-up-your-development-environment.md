@@ -29,7 +29,7 @@ What is [Vagrant](http://vagrantup.com)? It's a headless (no UI), virtual develo
 8. Run `vagrant ssh` to ssh into your virtual machine.
 9. Upgrade to Ruby 2.0 by running: `rvm install 2.0.0 && rvm --default use 2.0.0`
 11. Install nodejs as a JavaScript runtime: `sudo apt-get install nodejs`
-13. `cd /vagrant/wrektranet-new` to get to the project directory.
+13. `cd /vagrant/wrektranet` to get to the project directory.
 
 ### Dependencies
 
@@ -39,27 +39,27 @@ What is [Vagrant](http://vagrantup.com)? It's a headless (no UI), virtual develo
 
 ### Database
 
-1. Copy `config/database.yml.example` to `config/database.yml`.
-2. Set a `username` and `password` if necessary.
+1. `cp config/database.yml.example config/database.yml`
+2. Set a `username` and `password` in your `database.yml` if necessary.
+3. `cp config/application.yml.example config/application.yml`
 
 The Rails Vagrant box might have a username and password. Try looking it up or looking through its source. Someone should udpate this if they figure it out.
 
-Now you can run the commands to set the database up (creating it, loading the database schema, setting up the separate testing database):
+Now you can run the commands to set the database up (creating it, loading the database schema, setting up the separate testing database, creating seed data):
 
 ```bash
 bundle exec rake db:create:all
 bundle exec rake db:schema:load
 bundle exec rake db:test:prepare
+bundle exec rake db:seed
 ```
 
-#### Seed
-1. Copy `config/application.yml.example` to `config/application.yml`.
-2. Run `bundle exec rake db:seed`
+* Start the app with `rails server` or `rails s`
+* Go to `localhost:3000` to see the app. You can login with `gpb@wrek.org` and `password`, which was specified in `db/seeds.rb`.
+* Optionally, you can run the app using `guard` to watch for updates to tests and changes that require restarting the server.
 
-Start the app with `rails server` or `rails s` and you are good to go, but I recommend running `guard` to watch for updates to tests and changes that require restarting the server.
+### FAQ and Cheat Sheet
 
-Go to `localhost:3000` to see the app. You can login with `gpb@wrek.org` and `password`.
-
-### Help, I've run into some issues!
-
-google it first pls, put FAQs below if you think it's helpful.
+* Need to run database migrations? `bundle exec rake db:migrate`
+* Need to install gems? `bundle install`
+* [Here's a cheat sheet.](http://www.pragtob.info/rails-beginner-cheatsheet/)
