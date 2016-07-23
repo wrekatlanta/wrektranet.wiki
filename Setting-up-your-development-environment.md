@@ -4,7 +4,7 @@ Make sure you have Ruby 2, Rails 4, node.js (or some JS runtime), and MySQL inst
 
 #### Mac OS X
 1. [Follow this, skipping SQLite and stopping once you've installed Rails.](http://www.createdbypete.com/articles/ruby-on-rails-development-setup-for-mac-osx/)
-2. [Install MySQL](http://madebyhoundstooth.com/blog/install-mysql-on-mountain-lion-with-homebrew/).
+2. [Install MySQL](http://web.archive.org/web/20151128163602/http://madebyhoundstooth.com/blog/install-mysql-on-mountain-lion-with-homebrew/).
 3. Install **node.js**: `brew install node`
 
 #### Windows
