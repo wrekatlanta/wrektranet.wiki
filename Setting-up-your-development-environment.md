@@ -20,16 +20,13 @@ You're using Linux, surely you can figure it out!
 What is [Vagrant](http://vagrantup.com)? It's a headless (no UI), virtual development environment. You can run Vagrant in [VirtualBox](http://virtualbox.org) on pretty much any machine, so this is a good option if you want to skip the OS-specific stuff.
 
 1. Install Vagrant and VirtualBox.
-2. ~~`git clone https://github.com/amaia/rails-starter-box` - this is a Rails starter box for Vagrant that's configured to install most things you'll need.~~
-3. ~~`cd rails-starter-box`~~
-4. ~~`git submodule init`~~
-5. ~~`git submodule update`~~ **Deprecated as of 2014. Rolling our own.**
-6. `git clone git@github.com:wrekatlanta/wrektranet.git`
-7. Run `vagrant up` to set up the virtual machine.
-8. Run `vagrant ssh` to ssh into your virtual machine.
-9. Upgrade to Ruby 2.0 by running: `rvm install 2.0.0 && rvm --default use 2.0.0`
-11. Install nodejs as a JavaScript runtime: `sudo apt-get install nodejs`
-13. `cd /vagrant/wrektranet` to get to the project directory.
+2. `git clone git@github.com:wrekatlanta/wrektranet.git`
+3. Grab the [Oracle InstantClient files from Oracle for Linux](http://www.oracle.com/technetwork/topics/linuxx86-64soft-092277.html), and move them into the top-level Wrektranet directory
+4. Run `vagrant up` to set up the virtual machine.
+5. Run `vagrant ssh` to ssh into your virtual machine.
+6. `cd /vagrant/wrektranet` to get to the project directory.
+7. Either get the correct `database.yml` and `application.yml` files from IT Director or Webmaster, or alter the example files to have the username `root` instead of `travis`
+8. Run `rails s` and see if it all starts up
 
 ### Dependencies
 
