@@ -60,6 +60,7 @@ bundle exec rake db:seed
 
 ### FAQ and Cheat Sheet
 
+* Need to nuke the database? `bundle exec rake db:drop:all`
 * Need to run database migrations? `bundle exec rake db:migrate`
 * Need to install gems? `bundle install`
 * [Here's a cheat sheet.](http://www.pragtob.info/rails-beginner-cheatsheet/)
