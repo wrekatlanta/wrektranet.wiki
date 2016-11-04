@@ -36,9 +36,8 @@ What is [Vagrant](http://vagrantup.com)? It's a headless (no UI), virtual develo
 4. Run `vagrant up` to set up the virtual machine.
 5. Run `vagrant ssh` to ssh into your virtual machine.
 6. `cd /vagrant/wrektranet` to get to the project directory.
-7. Either get the correct `database.yml` and `application.yml` files from IT Director or Webmaster, or alter the example files to have the username `root` instead of `travis`
-8. Set up the database by following the instructions under the **Database** section
-9. Run `rails s` and see if it all starts up
+7. Set up the database by following the instructions under the **Database** section
+8. Run `rails s` and see if it all starts up
 
 ### Dependencies
 
