@@ -16,11 +16,17 @@ Make sure you have Ruby 2, Rails 4, node.js (or some JS runtime), and MySQL inst
 
 #### Windows
 
-Can someone help me out here?
+Use Vagrant. 
 
-#### Linux
+#### GNU/Linux
 
-You're using Linux, surely you can figure it out!
+If you're using Ubuntu or a Debian-based system, you can more or less run the
+`bootstrap.sh` file that sets up Vagrant. Otherwise, the commands should be
+very similar. Follow along, and you should generally get it right. Do note that
+the Oracle MySQL setup may be different (e.g. where to put certain
+configuration files, etc.), so you may want to look up setup for your exact
+distribution
+
 
 #### Vagrant
 
