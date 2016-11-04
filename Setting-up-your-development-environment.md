@@ -15,17 +15,15 @@ Make sure you have Ruby 2, Rails 4, node.js (or some JS runtime), and MySQL inst
 3. Install **node.js**: `brew install node`
 
 #### Windows
-
 Use Vagrant. 
 
 #### GNU/Linux
-
 If you're using Ubuntu or a Debian-based system, you can more or less run the
 `bootstrap.sh` file that sets up Vagrant. Otherwise, the commands should be
 very similar. Follow along, and you should generally get it right. Do note that
 the Oracle MySQL setup may be different (e.g. where to put certain
 configuration files, etc.), so you may want to look up setup for your exact
-distribution
+distribution.
 
 
 #### Vagrant
