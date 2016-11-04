@@ -1,3 +1,10 @@
+### Recommended Setup
+Setting-up much of this requires many dependencies and a lot of screwing around
+with MySQL. We recommend you use Vagrant to set it all up. It's more clean (all
+dependencies go in a VM, not your local machine), and enforces consistency
+across all development environments (free reproducability).
+
+
 ### System Dependencies
 
 Make sure you have Ruby 2, Rails 4, node.js (or some JS runtime), and MySQL installed. If not, follow one of the below!
