@@ -49,7 +49,7 @@ What is [Vagrant](http://vagrantup.com)? It's a headless (no UI), virtual develo
 
 1. `cp config/database.yml.example config/database.yml`
 2. Set a `username` and `password` in your `database.yml` if necessary.
-3. `cp config/application.yml.example config/application.yml`
+3. `cp config/application.example.yml config/application.yml`
 
 The Rails Vagrant box might have a username and password. Try looking it up or looking through its source. Someone should udpate this if they figure it out.
 
