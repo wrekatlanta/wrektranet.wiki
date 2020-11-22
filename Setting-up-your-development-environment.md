@@ -47,7 +47,7 @@ What is [Vagrant](http://vagrantup.com)? It's a headless (no UI), virtual develo
 
 ### Database
 
-1. `cp config/database.yml.example config/database.yml`
+1. `cp config/database.example.yml config/database.yml`
 2. Set a `username` and `password` in your `database.yml` if necessary.
 3. `cp config/application.example.yml config/application.yml`
 
